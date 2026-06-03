@@ -34,7 +34,13 @@
     {
       "id": 6,
       "prompt": "我想启动一个会持续迭代输出质量的 AI 报告项目。之前每次用户说读不懂、像内部复盘、不是营销洞察，AI 都只是加 validator 或修 prompt。请用 good-start-skill 把项目启动文档和防补丁化机制一起立起来。",
-      "expected_output": "Should create or propose docs plus a system capability iteration contract and producer pattern library, require first-draft test and consumption maps, extract the human judgement standard, draft a node-role hypothesis when product shape is unclear, locate the first generation point, classify preference/quality/contract/capability/danger, distinguish case fix from method upgrade, place capability in producer/input compiler before validators, remove or bound masking fallback, expose only minimal user decision objects in UI, converge requirement changes into current contracts, and define official-entrypoint proof plus downstream consumption and old-path closure checks.",
+      "expected_output": "Should create or propose docs plus a system capability iteration contract and producer pattern library, require first-draft test and consumption maps, extract the human judgement standard, classify the iteration delta as union/evolution/constrain/replace/reversal/exception/experiment/deprecate, draft a node-role hypothesis when product shape is unclear, locate the first generation point, classify preference/quality/contract/capability/danger, distinguish case fix from method upgrade, place capability in producer/input compiler before validators, remove or bound masking fallback, expose only minimal user decision objects in UI, converge requirement changes into current contracts, and define official-entrypoint proof plus downstream consumption and old-path closure checks.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "用户连续三轮都在说不满意，但不是要推翻。帮我启动一个项目规则：每轮反馈都先判断是取并集、演进、收窄、替换、推翻、例外还是实验，避免 AI 动不动回退。",
+      "expected_output": "Should add an iteration delta checklist or ledger to the project scaffold, default to union/evolution/constrain when the user does not explicitly ask to undo, require keep/add/change/remove fields, and connect replacement or deprecation to official-path proof.",
       "files": []
     }
   ]

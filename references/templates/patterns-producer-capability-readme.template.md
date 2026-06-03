@@ -19,6 +19,7 @@ If no, the change is a guardrail or surface patch, not the capability upgrade.
 ```text
 problem symptom:
 judgement standard:
+iteration relationship:
 root-cause layer:
 capability source:
 official entrypoint:
@@ -195,3 +196,27 @@ node_role_contract:
 ```
 
 After confirmation, bind producer prompt, packet schema, UI surface, and tests to this contract.
+
+## Pattern: Iteration Delta Ledger
+
+Use when feedback arrives across several rounds and the team risks treating every new correction as rollback.
+
+```yaml
+iteration_delta:
+  new_feedback: ""
+  current_contract_touched: ""
+  relationship: "union | evolution | constrain | replace | reversal | exception | experiment | deprecate"
+  keep:
+    - ""
+  add:
+    - ""
+  change:
+    - ""
+  remove_or_deprecate:
+    - ""
+  official_proof_needed:
+    - ""
+```
+
+Default to `union`, `evolution`, or `constrain` unless the user explicitly asks to undo.
+If a rule is replaced, name the old rule and add a no-read/no-use check for the old path.

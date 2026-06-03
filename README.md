@@ -147,6 +147,7 @@ These enforce ideas like:
 - remove or bound masking fallback
 - expose only the smallest human decision object in UI
 - draft a node-role hypothesis when product shape is unclear
+- classify multi-round feedback as union, evolution, constrain, replace, reversal, exception, experiment, or deprecate
 - prove downstream consumption and old-path closure
 
 This is where `good-start-skill` connects with [Patch to PowerUp](https://github.com/banjopiiin1021/PatchtoPowerUp): `good-start-skill` installs the anti-patch contract at project birth; Patch to PowerUp is the working method used during later iteration.
@@ -178,6 +179,44 @@ downstream_reads:
 Then the human only has to correct the wrong slot.
 
 That is how vague dissatisfaction becomes a product contract.
+
+## Iteration Delta Checklist
+
+New feedback should not automatically roll back the previous decision.
+
+Many useful product conversations move like this:
+
+```text
+first round: find the direction
+second round: add a missing boundary
+third round: narrow what should be visible
+fourth round: deprecate the old fallback
+```
+
+That is not chaos.
+That is accumulated product knowledge, if the project records the relationship between rounds.
+
+The scaffold therefore includes an iteration delta pattern:
+
+```yaml
+iteration_delta:
+  new_feedback: ""
+  current_contract_touched: ""
+  relationship: "union | evolution | constrain | replace | reversal | exception | experiment | deprecate"
+  keep:
+    - ""
+  add:
+    - ""
+  change:
+    - ""
+  remove_or_deprecate:
+    - ""
+  official_proof_needed:
+    - ""
+```
+
+The default is not rollback.
+If the user did not explicitly ask to undo, start by checking whether the new feedback is `union`, `evolution`, or `constrain`.
 
 ## Repository Layout
 
