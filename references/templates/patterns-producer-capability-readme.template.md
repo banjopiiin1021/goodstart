@@ -20,6 +20,7 @@ If no, the change is a guardrail or surface patch, not the capability upgrade.
 problem symptom:
 judgement standard:
 iteration relationship:
+alignment artifact:
 root-cause layer:
 capability source:
 official entrypoint:
@@ -220,3 +221,24 @@ iteration_delta:
 
 Default to `union`, `evolution`, or `constrain` unless the user explicitly asks to undo.
 If a rule is replaced, name the old rule and add a no-read/no-use check for the old path.
+
+## Pattern: Alignment Record
+
+Use when a conversation resolves an important judgement that future runs must not rediscover from scratch.
+
+```yaml
+alignment_record:
+  aligned_at: ""
+  alignment: ""
+  trigger_context: ""
+  correct_judgement: ""
+  enters: "current_contract | proposed_change | knowledge_current | prompt_compiler | schema | pattern_library | memory_note"
+  owner_contract_or_doc: ""
+  runtime_consumer:
+    - ""
+  proof_or_test:
+    - ""
+```
+
+If it affects runtime, memory alone is not enough.
+Name the runtime consumer and proof path.

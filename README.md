@@ -218,6 +218,44 @@ iteration_delta:
 The default is not rollback.
 If the user did not explicitly ask to undo, start by checking whether the new feedback is `union`, `evolution`, or `constrain`.
 
+## Alignment As Artifact
+
+Some of the most important project decisions happen in small alignment moments:
+
+```text
+声音流广告是触点。
+场景营销是策略方法。
+Strategy 必须先定场景策略，声音流只能作为执行触点。
+```
+
+If that only lives in chat, the next session does not have a runtime rule.
+
+So the scaffold includes an alignment record:
+
+```yaml
+alignment_record:
+  aligned_at: ""
+  alignment: ""
+  trigger_context: ""
+  correct_judgement: ""
+  enters: "current_contract | proposed_change | knowledge_current | prompt_compiler | schema | pattern_library | memory_note"
+  owner_contract_or_doc: ""
+  runtime_consumer:
+    - ""
+  proof_or_test:
+    - ""
+```
+
+The rule:
+
+- stable runtime invariant -> active `current` contract
+- business ontology boundary -> current knowledge source plus prompt/input consumer
+- product shape decision -> node contract and UI/producer tests
+- unproven method -> proposed change or dated alignment note with promotion criteria
+- one-off preference -> feedback memory, not hard contract
+
+Chat memory is not enough for anything that should change runtime behavior.
+
 ## Repository Layout
 
 ```text

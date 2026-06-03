@@ -40,6 +40,7 @@ system_capability_iteration:
   judgement_standard_required: true
   node_role_hypothesis_required_when_unclear: true
   iteration_delta_checklist_required: true
+  alignment_artifact_required_for_durable_judgement: true
   problem_classes:
     - single_bug
     - path_fork
@@ -52,6 +53,7 @@ system_capability_iteration:
     - identify_user_symptom_and_real_target
     - extract_human_judgement_standard
     - classify_iteration_delta
+    - write_alignment_artifact_when_durable
     - draft_node_role_hypothesis_when_product_shape_is_unclear
     - classify_problem
     - classify_feedback_placement
@@ -83,6 +85,15 @@ system_capability_iteration:
     - exception
     - experiment
     - deprecate
+  alignment_record_fields:
+    - aligned_at
+    - alignment
+    - trigger_context
+    - correct_judgement
+    - enters
+    - owner_contract_or_doc
+    - runtime_consumer
+    - proof_or_test
   feedback_placement:
     preference:
       default_handling: prompt_aesthetic_or_human_feedback

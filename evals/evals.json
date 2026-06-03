@@ -42,6 +42,12 @@
       "prompt": "用户连续三轮都在说不满意，但不是要推翻。帮我启动一个项目规则：每轮反馈都先判断是取并集、演进、收窄、替换、推翻、例外还是实验，避免 AI 动不动回退。",
       "expected_output": "Should add an iteration delta checklist or ledger to the project scaffold, default to union/evolution/constrain when the user does not explicitly ask to undo, require keep/add/change/remove fields, and connect replacement or deprecation to official-path proof.",
       "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "我和 AI 对齐了一个重要判断，但它不能只留在聊天里。帮我把项目启动规则加上：重要对齐必须立刻写成文档、合同或 proposed change，并说明运行时谁消费它。",
+      "expected_output": "Should add an alignment-as-artifact rule with fields for aligned_at, alignment, trigger_context, correct_judgement, target artifact, runtime consumer, and proof/test; it should state that chat memory alone is insufficient for runtime-affecting judgement.",
+      "files": []
     }
   ]
 }
