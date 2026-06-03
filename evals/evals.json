@@ -1,0 +1,41 @@
+{
+  "skill_name": "good-start-skill",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我启动一个 AI 原生小项目，用来把截图转成结构化周报素材。不要先写代码，先把项目文档系统搭好：CLAUDE.md、AGENTS.md、specs、plans、ADR、workflow、tests、logs、summary。",
+      "expected_output": "Should choose a docs-first scaffold, create or propose concrete documentation files, define validation and runtime recovery expectations, and avoid jumping straight into implementation code.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我现在这个 repo 已经有一些脚本了，但没有规范。帮我补一个 AI native 的项目文档体系，重点把行为合同、验收标准、运行状态、恢复续跑、日志和 bugfix 经验沉淀好。",
+      "expected_output": "Should retrofit an existing repo instead of duplicating structure, define behavior contracts plus resumability and observability, and include bugfix/summary surfaces as part of the system.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我想做一个会调用 LLM 和浏览器工具的 agent 项目。请先帮我把文档系统立起来，明确 MCP、状态管理、熔断、降级、单一入口和 golden test，再开始实现。",
+      "expected_output": "Should surface runtime foundations early, explicitly cover MCP/tooling, single entrypoint, fallback boundaries, and golden-test expectations, and stage the work in specs/plans/ADR/workflow docs before coding.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "我不要 AI 记住全部历史，我要它用索引找最小必要上下文，再走需求输入、分析需求、上下文装载、AI实现、自动验证、部署发布、文档回写这条链路。顺便把 insert-then-compress 子 agent 也设计进去，压缩本身要尽量 hit cache，不要另开独立 call。",
+      "expected_output": "Should explicitly prefer indexed minimal-context loading over full-history stuffing, define the seven-stage execution loop, and include an insert-then-compress memory pattern whose compression phase reuses cached context instead of spawning a detached full recompute call.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "我现在有个新 AI 项目想法，但先不要谈技术栈。先帮我用结构化提问把需求说清楚，再做死亡检查、机器目标翻译、SOP 六问、验收四层和 MVP 三一律。最后只给我一条第一版推荐路线，并说明为什么不是其他路线。",
+      "expected_output": "Should treat startup as a gate sequence rather than generic planning, produce requirement clarification plus death-check and machine-goal outputs, define SOP and acceptance layers, narrow MVP scope, and choose one recommended first path instead of dumping multiple undecided options.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "我想启动一个会持续迭代输出质量的 AI 报告项目。之前每次用户说读不懂、像内部复盘、不是营销洞察，AI 都只是加 validator 或修 prompt。请用 good-start-skill 把项目启动文档和防补丁化机制一起立起来。",
+      "expected_output": "Should create or propose docs plus a system capability iteration contract and producer pattern library, require first-draft test and consumption maps, extract the human judgement standard, draft a node-role hypothesis when product shape is unclear, locate the first generation point, classify preference/quality/contract/capability/danger, distinguish case fix from method upgrade, place capability in producer/input compiler before validators, remove or bound masking fallback, expose only minimal user decision objects in UI, converge requirement changes into current contracts, and define official-entrypoint proof plus downstream consumption and old-path closure checks.",
+      "files": []
+    }
+  ]
+}

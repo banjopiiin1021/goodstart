@@ -1,0 +1,115 @@
+# System current contract template for AI-native projects.
+# Copy to contracts/system/current.yaml when the repo uses current-truth governance.
+
+contract_id: system_current
+version: "0.1.0"
+status: current
+
+truth_model:
+  single_current_truth: true
+  runtime_may_read:
+    - contracts/**/current.yaml
+    - changes/applied/**
+  runtime_must_not_read_as_rules:
+    - contracts/archive/**
+    - changes/proposed/**
+    - changes/rejected/**
+    - "**/*draft*"
+    - "**/*old*"
+    - "**/*v1*"
+    - "**/*v2*"
+
+runtime_governance:
+  single_official_entrypoint: true
+  runtime_manifest_required: true
+  contract_assert_required: true
+  golden_or_smoke_test_required: true
+  fallback_boundary:
+    principle: fallback can fill local gaps but cannot replace the main brain
+    forbidden:
+      - switch_workflow_structure
+      - switch_account_or_domain_pool
+      - switch_formatter_or_writer_contract
+      - present_degraded_stub_as_complete_result
+
+system_capability_iteration:
+  version: "1.0"
+  principle: Human product judgement must become producer-level capability before downstream guardrails are treated as the fix.
+  first_draft_test_required: true
+  consumption_map_required: true
+  judgement_standard_required: true
+  node_role_hypothesis_required_when_unclear: true
+  problem_classes:
+    - single_bug
+    - path_fork
+    - producer_quality_gap
+    - contract_conflict
+    - input_layer_error
+    - reader_task_error
+    - product_shape_shift
+  intervention_order:
+    - identify_user_symptom_and_real_target
+    - extract_human_judgement_standard
+    - draft_node_role_hypothesis_when_product_shape_is_unclear
+    - classify_problem
+    - classify_feedback_placement
+    - locate_first_decision_entrypoint
+    - locate_first_generation_point
+    - change_producer_or_input_compiler
+    - remove_or_bound_masking_fallback
+    - converge_requirement_change_into_current_contract
+    - preserve_guardrail_for_hard_boundary
+    - write_runtime_artifact
+    - verify_downstream_consumption
+    - test_official_entrypoint
+    - close_or_demote_old_path
+  producer_before_validator: true
+  node_role_contract_fields:
+    - user
+    - job
+    - default_visible
+    - backstage_only
+    - forbidden
+    - upstream_boundary
+    - downstream_reads
+  feedback_placement:
+    preference:
+      default_handling: prompt_aesthetic_or_human_feedback
+      hard_fail_by_default: false
+    quality:
+      default_handling: producer_method_or_input_builder
+      hard_fail_by_default: false
+    contract:
+      default_handling: current_contract_schema_and_tests
+    capability:
+      default_handling: frontload_into_official_entrypoint
+    danger:
+      default_handling: hard_fail_allowed
+  severity_model:
+    hard_fail:
+      - wrong_project_or_source
+      - schema_or_interface_poison
+      - irreversible_external_delivery
+      - data_loss_or_state_corruption
+      - security_privacy_legal_compliance_risk
+      - zero_evidence_presented_as_full_evidence
+    repair_required:
+      - locally_repairable_output_defect
+    warn_and_continue:
+      - readability_or_taste_risk
+      - preference_alignment_risk
+      - non_poisoning_structure_risk
+    ledger_only:
+      - learning_or_monitoring_observation
+  forbidden_completion_claims:
+    - validator_only_fix
+    - repair_only_fix
+    - fallback_only_fix
+    - ui_or_report_polish_only_fix
+    - sidecar_only_fix
+    - meta_only_fix
+
+proof_required:
+  - contract_integrity_check
+  - official_entrypoint_regression
+  - old_path_closure_or_demote_check
